@@ -12,6 +12,7 @@ struct RevolutApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .background(RevolutTheme.background)
         }
     }
 }
